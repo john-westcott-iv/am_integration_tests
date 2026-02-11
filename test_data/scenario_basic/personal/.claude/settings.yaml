@@ -1,0 +1,12 @@
+developer:
+  name: "John Doe"
+  email: "john@acme.com"
+
+testing:
+  min_coverage: 90
+  verbose: true
+
+editor:
+  theme: "dark"
+  font_size: 14
+

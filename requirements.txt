@@ -1,0 +1,8 @@
+# Integration test dependencies
+pytest>=7.0.0
+claude-code-sdk
+pyyaml
+
+# These should be installed in development mode from local directories:
+# pip install -e ../agent_manager
+# pip install -e ../am_agent_claude

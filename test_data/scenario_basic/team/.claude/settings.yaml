@@ -1,0 +1,12 @@
+team:
+  name: "Backend Engineering"
+  slack_channel: "#backend-eng"
+
+testing:
+  min_coverage: 85
+  timeout_seconds: 30
+
+database:
+  type: "postgresql"
+  pool_size: 10
+

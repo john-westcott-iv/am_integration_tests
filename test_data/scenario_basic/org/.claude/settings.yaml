@@ -1,0 +1,12 @@
+organization:
+  name: "ACME Corp"
+  domain: "acme.com"
+
+testing:
+  min_coverage: 80
+  framework: "pytest"
+
+code_style:
+  line_length: 120
+  formatter: "ruff"
+

@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "company-docs": {
+      "command": "npx",
+      "args": ["-y", "@acme/mcp-docs"],
+      "env": {
+        "DOCS_URL": "https://docs.acme.com"
+      }
+    },
+    "jira": {
+      "command": "npx",
+      "args": ["-y", "@acme/mcp-jira"],
+      "env": {
+        "JIRA_URL": "https://acme.atlassian.net"
+      }
+    }
+  }
+}
+
